@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Android-Projekt</string>
+    <string name="titulo_bienvenida">Willkommen bei Android!</string>
+    <string name="subtitulo_info">Mehrsprachige Unterstützung, skalierbarer Nine-Patch-Hintergrund und responsives Design für verschiedene Bildschirmgrößen.</string>
+    <string name="boton_accion">Projekt erkunden</string>
+    <string name="mensaje_toast">Anwendung läuft auf Deutsch!</string>
+    <string name="etiqueta_idioma">Aktuelle Sprache: Deutsch</string>
+    <string name="idioma_es">ES</string>
+    <string name="idioma_en">EN</string>
+    <string name="idioma_fr">FR</string>
+    <string name="idioma_de">DE</string>
+</resources>

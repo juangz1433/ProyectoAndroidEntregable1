@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="margen_pantalla">48dp</dimen>
+    <dimen name="padding_tarjeta">32dp</dimen>
+    <dimen name="radio_tarjeta">24dp</dimen>
+    <dimen name="texto_titulo">36sp</dimen>
+    <dimen name="texto_subtitulo">20sp</dimen>
+    <dimen name="texto_etiqueta">16sp</dimen>
+    <dimen name="texto_boton">18sp</dimen>
+    <dimen name="espacio_vertical">18dp</dimen>
+</resources>

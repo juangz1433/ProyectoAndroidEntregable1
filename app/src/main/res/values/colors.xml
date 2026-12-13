@@ -1,0 +1,8 @@
+<resources>
+    <color name="azul_primario">#0D47A1</color>
+    <color name="azul_oscuro">#002171</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="tarjeta_fondo">#D9FFFFFF</color>
+    <color name="texto_principal">#102027</color>
+    <color name="texto_secundario">#37474F</color>
+</resources>

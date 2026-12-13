@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Entregable Android</string>
+    <string name="titulo_bienvenida">¡Bienvenido a Android!</string>
+    <string name="subtitulo_info">Soporte multilenguaje, fondo Nine-Patch redimensionable y diseño adaptable a múltiples pantallas.</string>
+    <string name="boton_accion">Explorar proyecto</string>
+    <string name="mensaje_toast">¡Aplicación ejecutándose en Español!</string>
+    <string name="etiqueta_idioma">Idioma actual: Español (por defecto)</string>
+    <string name="idioma_es">ES</string>
+    <string name="idioma_en">EN</string>
+    <string name="idioma_fr">FR</string>
+    <string name="idioma_de">DE</string>
+</resources>

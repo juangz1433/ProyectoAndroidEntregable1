@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Android Deliverable</string>
+    <string name="titulo_bienvenida">Welcome to Android!</string>
+    <string name="subtitulo_info">Multi-language support, resizable Nine-Patch background, and responsive multi-screen layout.</string>
+    <string name="boton_accion">Explore Project</string>
+    <string name="mensaje_toast">Application running in English!</string>
+    <string name="etiqueta_idioma">Current language: English</string>
+    <string name="idioma_es">ES</string>
+    <string name="idioma_en">EN</string>
+    <string name="idioma_fr">FR</string>
+    <string name="idioma_de">DE</string>
+</resources>

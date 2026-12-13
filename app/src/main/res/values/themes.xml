@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ProyectoEntregable1" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_primario</item>
+        <item name="colorPrimaryVariant">@color/azul_oscuro</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="android:statusBarColor">@color/azul_primario</item>
+    </style>
+</resources>

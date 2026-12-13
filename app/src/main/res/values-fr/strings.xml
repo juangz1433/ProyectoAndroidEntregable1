@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Livrable Android</string>
+    <string name="titulo_bienvenida">Bienvenue sur Android !</string>
+    <string name="subtitulo_info">Prise en charge multilingue, arrière-plan Nine-Patch redimensionnable et interface adaptable à plusieurs écrans.</string>
+    <string name="boton_accion">Explorer le projet</string>
+    <string name="mensaje_toast">Application exécutée en Français !</string>
+    <string name="etiqueta_idioma">Langue actuelle : Français</string>
+    <string name="idioma_es">ES</string>
+    <string name="idioma_en">EN</string>
+    <string name="idioma_fr">FR</string>
+    <string name="idioma_de">DE</string>
+</resources>
